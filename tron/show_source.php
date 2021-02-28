@@ -10,7 +10,7 @@ if (!in_array($_GET['file'], ['tron_utils.php'])) {
 
 ?>
 <h2 class="mt-3"><?Php echo $_GET['file']?></h2>
-
-<pre style='border-radius:none;'><?php echo htmlentities(file_get_contents("tron_utils.php"));?></pre> 		
+<hr/>
+<pre style='border-radius:none;'><?php echo htmlentities(file_get_contents($_GET['file']));?></pre> 		
 <?php
 include_once("html_footer.php");
